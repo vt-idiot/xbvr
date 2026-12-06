@@ -215,7 +215,6 @@ func ScrapeR18D(out *[]models.ScrapedScene, queryString string) error {
 				log.Errorln("Failed to fetch R18.dev data for", content_id, ":", err)
 				continue
 			}
-			sc.Tags = append(sc.Tags, name)
 		}
 		if res.StatusCode() != 200 {
 			log.Errorln("R18.dev returned", res.StatusCode(), "for", v)
